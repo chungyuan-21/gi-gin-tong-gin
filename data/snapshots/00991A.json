@@ -1,53 +1,59 @@
 {
-  "asOfDate": "2026-12-03",
+  "asOfDate": "2026-12-04",
   "holdings": [
     {
       "stockCode": "2330",
       "stockName": "台灣積體",
       "shares": 4200000.0,
-      "weight": 14.5
+      "weight": 14.852
     },
     {
       "stockCode": "2383",
       "stockName": "台光電子",
       "shares": 1450000.0,
-      "weight": 9.936
+      "weight": 10.141
     },
     {
       "stockCode": "3017",
       "stockName": "奇鋐科技",
       "shares": 1800000.0,
-      "weight": 8.174
+      "weight": 8.041
     },
     {
       "stockCode": "2454",
       "stockName": "聯發科技",
       "shares": 1300000.0,
-      "weight": 7.745
+      "weight": 7.831
     },
     {
       "stockCode": "3037",
       "stockName": "欣興電子",
       "shares": 5800000.0,
-      "weight": 7.144
+      "weight": 7.151
     },
     {
       "stockCode": "2059",
       "stockName": "川湖科技",
       "shares": 550000.0,
-      "weight": 6.307
+      "weight": 6.205
     },
     {
       "stockCode": "1303",
       "stockName": "南亞塑膠",
       "shares": 15000000.0,
-      "weight": 6.14
+      "weight": 6.173
     },
     {
       "stockCode": "3189",
       "stockName": "景碩科技",
       "shares": 5000000.0,
-      "weight": 4.623
+      "weight": 4.514
+    },
+    {
+      "stockCode": "3711",
+      "stockName": "日月光投",
+      "shares": 4800000.0,
+      "weight": 4.349
     },
     {
       "stockCode": "8046",
@@ -56,64 +62,70 @@
       "weight": 4.225
     },
     {
-      "stockCode": "3711",
-      "stockName": "日月光投",
-      "shares": 4800000.0,
-      "weight": 4.209
-    },
-    {
       "stockCode": "3653",
       "stockName": "健策精密",
       "shares": 430000.0,
-      "weight": 3.472
-    },
-    {
-      "stockCode": "6223",
-      "stockName": "旺矽科技",
-      "shares": 360000.0,
-      "weight": 2.717
+      "weight": 3.431
     },
     {
       "stockCode": "5274",
       "stockName": "信驊科技",
       "shares": 155500.0,
-      "weight": 2.673
+      "weight": 2.953
     },
     {
-      "stockCode": "2345",
-      "stockName": "智邦科技",
-      "shares": 870000.0,
-      "weight": 2.232
+      "stockCode": "6223",
+      "stockName": "旺矽科技",
+      "shares": 360000.0,
+      "weight": 2.791
     },
     {
       "stockCode": "2308",
       "stockName": "台達電子",
       "shares": 1200000.0,
-      "weight": 2.21
+      "weight": 2.253
+    },
+    {
+      "stockCode": "2345",
+      "stockName": "智邦科技",
+      "shares": 870000.0,
+      "weight": 2.13
     },
     {
       "stockCode": "3665",
       "stockName": "貿聯-KY",
       "shares": 810000.0,
-      "weight": 2.162
+      "weight": 2.11
     },
     {
       "stockCode": "2368",
       "stockName": "金像電子",
       "shares": 1500000.0,
-      "weight": 2.143
+      "weight": 2.037
     },
     {
       "stockCode": "4958",
       "stockName": "臻鼎-KY",
       "shares": 2400000.0,
-      "weight": 1.521
+      "weight": 1.527
     },
     {
       "stockCode": "6669",
       "stockName": "緯穎科技",
       "shares": 400000.0,
-      "weight": 0.978
+      "weight": 0.97
+    },
+    {
+      "stockCode": "3529",
+      "stockName": "力旺電子",
+      "shares": 70000.0,
+      "weight": 0.284
+    },
+    {
+      "stockCode": "3026",
+      "stockName": "禾伸堂企",
+      "shares": 375000.0,
+      "weight": 0.273
     },
     {
       "stockCode": "3105",
@@ -122,100 +134,88 @@
       "weight": 0.26
     },
     {
-      "stockCode": "3026",
-      "stockName": "禾伸堂企",
-      "shares": 375000.0,
-      "weight": 0.257
-    },
-    {
-      "stockCode": "3529",
-      "stockName": "力旺電子",
-      "shares": 70000.0,
-      "weight": 0.246
-    },
-    {
-      "stockCode": "2313",
-      "stockName": "華通電腦",
-      "shares": 700000.0,
-      "weight": 0.246
-    },
-    {
       "stockCode": "2603",
       "stockName": "長榮海運",
       "shares": 600000.0,
-      "weight": 0.241
+      "weight": 0.25
     },
     {
       "stockCode": "2317",
       "stockName": "鴻海精密",
       "shares": 700000.0,
-      "weight": 0.238
-    },
-    {
-      "stockCode": "2395",
-      "stockName": "研華股份",
-      "shares": 250000.0,
-      "weight": 0.238
-    },
-    {
-      "stockCode": "2408",
-      "stockName": "南亞科技",
-      "shares": 430000.0,
-      "weight": 0.237
+      "weight": 0.244
     },
     {
       "stockCode": "3231",
       "stockName": "緯創資通",
       "shares": 950000.0,
-      "weight": 0.237
+      "weight": 0.244
     },
     {
-      "stockCode": "6805",
-      "stockName": "富世達股",
-      "shares": 80000.0,
-      "weight": 0.233
+      "stockCode": "2408",
+      "stockName": "南亞科技",
+      "shares": 430000.0,
+      "weight": 0.241
     },
     {
-      "stockCode": "8299",
-      "stockName": "群聯電子",
-      "shares": 85000.0,
-      "weight": 0.233
+      "stockCode": "2395",
+      "stockName": "研華股份",
+      "shares": 250000.0,
+      "weight": 0.241
     },
     {
       "stockCode": "3293",
       "stockName": "鈊象電子",
       "shares": 190000.0,
-      "weight": 0.231
+      "weight": 0.238
+    },
+    {
+      "stockCode": "6805",
+      "stockName": "富世達股",
+      "shares": 80000.0,
+      "weight": 0.238
+    },
+    {
+      "stockCode": "2313",
+      "stockName": "華通電腦",
+      "shares": 700000.0,
+      "weight": 0.238
+    },
+    {
+      "stockCode": "8299",
+      "stockName": "群聯電子",
+      "shares": 85000.0,
+      "weight": 0.234
     },
     {
       "stockCode": "2382",
       "stockName": "廣達電腦",
       "shares": 550000.0,
-      "weight": 0.228
+      "weight": 0.232
     },
     {
       "stockCode": "2404",
       "stockName": "漢唐集成",
       "shares": 150000.0,
-      "weight": 0.226
+      "weight": 0.229
     },
     {
       "stockCode": "2618",
       "stockName": "長榮航空",
       "shares": 3000000.0,
-      "weight": 0.209
+      "weight": 0.211
     },
     {
       "stockCode": "1477",
       "stockName": "聚陽實業",
       "shares": 500000.0,
-      "weight": 0.198
+      "weight": 0.199
     },
     {
       "stockCode": "1476",
       "stockName": "儒鴻企業",
       "shares": 320000.0,
-      "weight": 0.182
+      "weight": 0.188
     },
     {
       "stockCode": "3008",

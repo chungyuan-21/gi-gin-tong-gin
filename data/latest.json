@@ -1,38 +1,56 @@
 {
-  "updatedAt": "2026-12-16 15:16:39",
+  "updatedAt": "2026-12-17 03:54:07",
   "etfs": [
     {
       "code": "00981A",
       "name": "主動統一台股增長",
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "stale": false,
       "holdings": [
         {
           "stockCode": "3231",
           "stockName": "緯創",
-          "sharesPrev": 14258000.0,
-          "sharesNew": 8461000.0,
-          "change": -5797000.0,
-          "weight": 0.51,
+          "sharesPrev": 8461000.0,
+          "sharesNew": 1961000.0,
+          "change": -6500000.0,
+          "weight": 0.12,
           "status": "decrease"
         },
         {
-          "stockCode": "4979",
-          "stockName": "華星光",
-          "sharesPrev": 957000.0,
-          "sharesNew": 444000.0,
-          "change": -513000.0,
-          "weight": 0.05,
+          "stockCode": "3189",
+          "stockName": "景碩",
+          "sharesPrev": 6155000.0,
+          "sharesNew": 3939000.0,
+          "change": -2216000.0,
+          "weight": 0.66,
           "status": "decrease"
         },
         {
-          "stockCode": "2454",
-          "stockName": "聯發科",
-          "sharesPrev": 5227000.0,
-          "sharesNew": 4793000.0,
-          "change": -434000.0,
-          "weight": 6.86,
-          "status": "decrease"
+          "stockCode": "6669",
+          "stockName": "緯穎",
+          "sharesPrev": 1582561.0,
+          "sharesNew": 2360561.0,
+          "change": 778000.0,
+          "weight": 1.47,
+          "status": "increase"
+        },
+        {
+          "stockCode": "2345",
+          "stockName": "智邦",
+          "sharesPrev": 8363000.0,
+          "sharesNew": 8443000.0,
+          "change": 80000.0,
+          "weight": 5.95,
+          "status": "increase"
+        },
+        {
+          "stockCode": "3653",
+          "stockName": "健策",
+          "sharesPrev": 2639000.0,
+          "sharesNew": 2689000.0,
+          "change": 50000.0,
+          "weight": 5.58,
+          "status": "increase"
         },
         {
           "stockCode": "2330",
@@ -40,7 +58,7 @@
           "sharesPrev": 20216000.0,
           "sharesNew": 20216000.0,
           "change": 0.0,
-          "weight": 17.26,
+          "weight": 16.92,
           "status": "unchanged"
         },
         {
@@ -49,7 +67,7 @@
           "sharesPrev": 5432000.0,
           "sharesNew": 5432000.0,
           "change": 0.0,
-          "weight": 8.23,
+          "weight": 8.49,
           "status": "unchanged"
         },
         {
@@ -58,16 +76,16 @@
           "sharesPrev": 7732000.0,
           "sharesNew": 7732000.0,
           "change": 0.0,
-          "weight": 7.28,
+          "weight": 7.56,
           "status": "unchanged"
         },
         {
-          "stockCode": "2345",
-          "stockName": "智邦",
-          "sharesPrev": 8363000.0,
-          "sharesNew": 8363000.0,
+          "stockCode": "2454",
+          "stockName": "聯發科",
+          "sharesPrev": 4793000.0,
+          "sharesNew": 4793000.0,
           "change": 0.0,
-          "weight": 5.66,
+          "weight": 6.97,
           "status": "unchanged"
         },
         {
@@ -76,16 +94,7 @@
           "sharesPrev": 27417000.0,
           "sharesNew": 27417000.0,
           "change": 0.0,
-          "weight": 5.65,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3653",
-          "stockName": "健策",
-          "sharesPrev": 2639000.0,
-          "sharesNew": 2639000.0,
-          "change": 0.0,
-          "weight": 5.41,
+          "weight": 5.59,
           "status": "unchanged"
         },
         {
@@ -94,7 +103,7 @@
           "sharesPrev": 20843000.0,
           "sharesNew": 20843000.0,
           "change": 0.0,
-          "weight": 5.02,
+          "weight": 5.15,
           "status": "unchanged"
         },
         {
@@ -107,12 +116,21 @@
           "status": "unchanged"
         },
         {
+          "stockCode": "3443",
+          "stockName": "創意",
+          "sharesPrev": 1224000.0,
+          "sharesNew": 1224000.0,
+          "change": 0.0,
+          "weight": 3.35,
+          "status": "unchanged"
+        },
+        {
           "stockCode": "2327",
           "stockName": "國巨*",
           "sharesPrev": 23519000.0,
           "sharesNew": 23519000.0,
           "change": 0.0,
-          "weight": 3.31,
+          "weight": 3.28,
           "status": "unchanged"
         },
         {
@@ -121,16 +139,7 @@
           "sharesPrev": 8106000.0,
           "sharesNew": 8106000.0,
           "change": 0.0,
-          "weight": 3.18,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3443",
-          "stockName": "創意",
-          "sharesPrev": 1224000.0,
-          "sharesNew": 1224000.0,
-          "change": 0.0,
-          "weight": 3.14,
+          "weight": 3.26,
           "status": "unchanged"
         },
         {
@@ -139,7 +148,7 @@
           "sharesPrev": 9220000.0,
           "sharesNew": 9220000.0,
           "change": 0.0,
-          "weight": 2.45,
+          "weight": 2.49,
           "status": "unchanged"
         },
         {
@@ -148,7 +157,7 @@
           "sharesPrev": 4539848.0,
           "sharesNew": 4539848.0,
           "change": 0.0,
-          "weight": 2.38,
+          "weight": 2.37,
           "status": "unchanged"
         },
         {
@@ -157,7 +166,7 @@
           "sharesPrev": 60392000.0,
           "sharesNew": 60392000.0,
           "change": 0.0,
-          "weight": 2.05,
+          "weight": 2.07,
           "status": "unchanged"
         },
         {
@@ -175,16 +184,7 @@
           "sharesPrev": 1877000.0,
           "sharesNew": 1877000.0,
           "change": 0.0,
-          "weight": 1.02,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3189",
-          "stockName": "景碩",
-          "sharesPrev": 6155000.0,
-          "sharesNew": 6155000.0,
-          "change": 0.0,
-          "weight": 1.02,
+          "weight": 1.01,
           "status": "unchanged"
         },
         {
@@ -193,16 +193,7 @@
           "sharesPrev": 206900.0,
           "sharesNew": 206900.0,
           "change": 0.0,
-          "weight": 0.94,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "6669",
-          "stockName": "緯穎",
-          "sharesPrev": 1582561.0,
-          "sharesNew": 1582561.0,
-          "change": 0.0,
-          "weight": 0.93,
+          "weight": 1.0,
           "status": "unchanged"
         },
         {
@@ -211,7 +202,7 @@
           "sharesPrev": 7956450.0,
           "sharesNew": 7956450.0,
           "change": 0.0,
-          "weight": 0.51,
+          "weight": 0.52,
           "status": "unchanged"
         },
         {
@@ -247,7 +238,7 @@
           "sharesPrev": 5027000.0,
           "sharesNew": 5027000.0,
           "change": 0.0,
-          "weight": 0.3,
+          "weight": 0.32,
           "status": "unchanged"
         },
         {
@@ -274,7 +265,7 @@
           "sharesPrev": 372000.0,
           "sharesNew": 372000.0,
           "change": 0.0,
-          "weight": 0.23,
+          "weight": 0.24,
           "status": "unchanged"
         },
         {
@@ -283,7 +274,7 @@
           "sharesPrev": 9355000.0,
           "sharesNew": 9355000.0,
           "change": 0.0,
-          "weight": 0.22,
+          "weight": 0.21,
           "status": "unchanged"
         },
         {
@@ -329,6 +320,15 @@
           "sharesNew": 592000.0,
           "change": 0.0,
           "weight": 0.05,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "4979",
+          "stockName": "華星光",
+          "sharesPrev": 444000.0,
+          "sharesNew": 444000.0,
+          "change": 0.0,
+          "weight": 0.04,
           "status": "unchanged"
         },
         {
@@ -462,62 +462,197 @@
     {
       "code": "00403A",
       "name": "主動統一升級50",
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "stale": false,
       "holdings": [
         {
-          "stockCode": "8046",
-          "stockName": "南電",
-          "sharesPrev": 1150000.0,
-          "sharesNew": 1000.0,
-          "change": -1149000.0,
-          "weight": 0.0,
+          "stockCode": "2449",
+          "stockName": "京元電子",
+          "sharesPrev": 3450000.0,
+          "sharesNew": 0,
+          "change": -3450000.0,
+          "weight": 0,
+          "status": "removed"
+        },
+        {
+          "stockCode": "2327",
+          "stockName": "國巨*",
+          "sharesPrev": 8800000.0,
+          "sharesNew": 6000000.0,
+          "change": -2800000.0,
+          "weight": 1.87,
           "status": "decrease"
         },
         {
-          "stockCode": "6442",
-          "stockName": "光聖",
-          "sharesPrev": 60000.0,
-          "sharesNew": 1000.0,
-          "change": -59000.0,
-          "weight": 0.0,
+          "stockCode": "3189",
+          "stockName": "景碩",
+          "sharesPrev": 4200000.0,
+          "sharesNew": 2000000.0,
+          "change": -2200000.0,
+          "weight": 0.75,
           "status": "decrease"
         },
         {
-          "stockCode": "2059",
-          "stockName": "川湖",
-          "sharesPrev": 45000.0,
-          "sharesNew": 1000.0,
-          "change": -44000.0,
-          "weight": 0.01,
-          "status": "decrease"
+          "stockCode": "1303",
+          "stockName": "南亞",
+          "sharesPrev": 10700000.0,
+          "sharesNew": 12100000.0,
+          "change": 1400000.0,
+          "weight": 2.19,
+          "status": "increase"
         },
         {
-          "stockCode": "3533",
-          "stockName": "嘉澤",
+          "stockCode": "2881",
+          "stockName": "富邦金",
           "sharesPrev": 0,
-          "sharesNew": 5000.0,
-          "change": 5000.0,
-          "weight": 0.01,
+          "sharesNew": 600000.0,
+          "change": 600000.0,
+          "weight": 0.07,
           "status": "new"
+        },
+        {
+          "stockCode": "2368",
+          "stockName": "金像電",
+          "sharesPrev": 700000.0,
+          "sharesNew": 150000.0,
+          "change": -550000.0,
+          "weight": 0.09,
+          "status": "decrease"
+        },
+        {
+          "stockCode": "5347",
+          "stockName": "世界",
+          "sharesPrev": 0,
+          "sharesNew": 300000.0,
+          "change": 300000.0,
+          "weight": 0.03,
+          "status": "new"
+        },
+        {
+          "stockCode": "3036",
+          "stockName": "文曄",
+          "sharesPrev": 1100000.0,
+          "sharesNew": 1361000.0,
+          "change": 261000.0,
+          "weight": 0.22,
+          "status": "increase"
+        },
+        {
+          "stockCode": "2360",
+          "stockName": "致茂",
+          "sharesPrev": 300000.0,
+          "sharesNew": 380000.0,
+          "change": 80000.0,
+          "weight": 0.33,
+          "status": "increase"
         },
         {
           "stockCode": "2330",
           "stockName": "台積電",
           "sharesPrev": 8850000.0,
-          "sharesNew": 8850000.0,
-          "change": 0.0,
-          "weight": 16.91,
-          "status": "unchanged"
+          "sharesNew": 8920000.0,
+          "change": 70000.0,
+          "weight": 16.67,
+          "status": "increase"
+        },
+        {
+          "stockCode": "3044",
+          "stockName": "健鼎",
+          "sharesPrev": 450000.0,
+          "sharesNew": 500000.0,
+          "change": 50000.0,
+          "weight": 0.23,
+          "status": "increase"
+        },
+        {
+          "stockCode": "6187",
+          "stockName": "萬潤",
+          "sharesPrev": 50000.0,
+          "sharesNew": 100000.0,
+          "change": 50000.0,
+          "weight": 0.06,
+          "status": "increase"
+        },
+        {
+          "stockCode": "1519",
+          "stockName": "華城",
+          "sharesPrev": 0,
+          "sharesNew": 50000.0,
+          "change": 50000.0,
+          "weight": 0.02,
+          "status": "new"
         },
         {
           "stockCode": "2454",
           "stockName": "聯發科",
           "sharesPrev": 2140000.0,
-          "sharesNew": 2140000.0,
-          "change": 0.0,
-          "weight": 6.86,
-          "status": "unchanged"
+          "sharesNew": 2180000.0,
+          "change": 40000.0,
+          "weight": 7.08,
+          "status": "increase"
+        },
+        {
+          "stockCode": "3653",
+          "stockName": "健策",
+          "sharesPrev": 1200000.0,
+          "sharesNew": 1230000.0,
+          "change": 30000.0,
+          "weight": 5.69,
+          "status": "increase"
+        },
+        {
+          "stockCode": "6278",
+          "stockName": "台表科",
+          "sharesPrev": 0,
+          "sharesNew": 1000.0,
+          "change": 1000.0,
+          "weight": 0.0,
+          "status": "new"
+        },
+        {
+          "stockCode": "2059",
+          "stockName": "川湖",
+          "sharesPrev": 1000.0,
+          "sharesNew": 0,
+          "change": -1000.0,
+          "weight": 0,
+          "status": "removed"
+        },
+        {
+          "stockCode": "3264",
+          "stockName": "欣銓",
+          "sharesPrev": 1000.0,
+          "sharesNew": 0,
+          "change": -1000.0,
+          "weight": 0,
+          "status": "removed"
+        },
+        {
+          "stockCode": "6442",
+          "stockName": "光聖",
+          "sharesPrev": 1000.0,
+          "sharesNew": 0,
+          "change": -1000.0,
+          "weight": 0,
+          "status": "removed"
+        },
+        {
+          "stockCode": "3665",
+          "stockName": "貿聯-KY",
+          "sharesPrev": 1000.0,
+          "sharesNew": 0,
+          "change": -1000.0,
+          "weight": 0,
+          "status": "removed"
+        },
+        {
+          "stockCode": "8046",
+          "stockName": "南電",
+          "sharesPrev": 1000.0,
+          "sharesNew": 0,
+          "change": -1000.0,
+          "weight": 0,
+          "status": "removed"
         },
         {
           "stockCode": "3017",
@@ -525,16 +660,7 @@
           "sharesPrev": 2900000.0,
           "sharesNew": 2900000.0,
           "change": 0.0,
-          "weight": 6.11,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3653",
-          "stockName": "健策",
-          "sharesPrev": 1200000.0,
-          "sharesNew": 1200000.0,
-          "change": 0.0,
-          "weight": 5.5,
+          "weight": 6.33,
           "status": "unchanged"
         },
         {
@@ -543,7 +669,7 @@
           "sharesPrev": 1585000.0,
           "sharesNew": 1585000.0,
           "change": 0.0,
-          "weight": 5.37,
+          "weight": 5.54,
           "status": "unchanged"
         },
         {
@@ -552,7 +678,7 @@
           "sharesPrev": 845000.0,
           "sharesNew": 845000.0,
           "change": 0.0,
-          "weight": 4.85,
+          "weight": 5.16,
           "status": "unchanged"
         },
         {
@@ -561,7 +687,7 @@
           "sharesPrev": 7300000.0,
           "sharesNew": 7300000.0,
           "change": 0.0,
-          "weight": 3.93,
+          "weight": 4.03,
           "status": "unchanged"
         },
         {
@@ -570,16 +696,7 @@
           "sharesPrev": 1000000.0,
           "sharesNew": 1000000.0,
           "change": 0.0,
-          "weight": 3.53,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "2327",
-          "stockName": "國巨*",
-          "sharesPrev": 8800000.0,
-          "sharesNew": 8800000.0,
-          "change": 0.0,
-          "weight": 2.77,
+          "weight": 3.52,
           "status": "unchanged"
         },
         {
@@ -588,7 +705,7 @@
           "sharesPrev": 6000000.0,
           "sharesNew": 6000000.0,
           "change": 0.0,
-          "weight": 2.77,
+          "weight": 2.73,
           "status": "unchanged"
         },
         {
@@ -597,25 +714,7 @@
           "sharesPrev": 1950956.0,
           "sharesNew": 1950956.0,
           "change": 0.0,
-          "weight": 2.55,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "8996",
-          "stockName": "高力",
-          "sharesPrev": 1880000.0,
-          "sharesNew": 1880000.0,
-          "change": 0.0,
-          "weight": 1.98,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "1303",
-          "stockName": "南亞",
-          "sharesPrev": 10700000.0,
-          "sharesNew": 10700000.0,
-          "change": 0.0,
-          "weight": 1.91,
+          "weight": 2.72,
           "status": "unchanged"
         },
         {
@@ -624,7 +723,16 @@
           "sharesPrev": 1260000.0,
           "sharesNew": 1260000.0,
           "change": 0.0,
-          "weight": 1.91,
+          "weight": 1.98,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "8996",
+          "stockName": "高力",
+          "sharesPrev": 1880000.0,
+          "sharesNew": 1880000.0,
+          "change": 0.0,
+          "weight": 1.97,
           "status": "unchanged"
         },
         {
@@ -633,7 +741,7 @@
           "sharesPrev": 180500.0,
           "sharesNew": 180500.0,
           "change": 0.0,
-          "weight": 1.83,
+          "weight": 1.95,
           "status": "unchanged"
         },
         {
@@ -642,16 +750,7 @@
           "sharesPrev": 450000.0,
           "sharesNew": 450000.0,
           "change": 0.0,
-          "weight": 1.67,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3189",
-          "stockName": "景碩",
-          "sharesPrev": 4200000.0,
-          "sharesNew": 4200000.0,
-          "change": 0.0,
-          "weight": 1.56,
+          "weight": 1.69,
           "status": "unchanged"
         },
         {
@@ -660,7 +759,7 @@
           "sharesPrev": 285000.0,
           "sharesNew": 285000.0,
           "change": 0.0,
-          "weight": 1.11,
+          "weight": 1.19,
           "status": "unchanged"
         },
         {
@@ -669,7 +768,7 @@
           "sharesPrev": 2800000.0,
           "sharesNew": 2800000.0,
           "change": 0.0,
-          "weight": 0.74,
+          "weight": 0.78,
           "status": "unchanged"
         },
         {
@@ -682,15 +781,6 @@
           "status": "unchanged"
         },
         {
-          "stockCode": "1560",
-          "stockName": "中砂",
-          "sharesPrev": 1100000.0,
-          "sharesNew": 1100000.0,
-          "change": 0.0,
-          "weight": 0.63,
-          "status": "unchanged"
-        },
-        {
           "stockCode": "2317",
           "stockName": "鴻海",
           "sharesPrev": 3200000.0,
@@ -700,12 +790,21 @@
           "status": "unchanged"
         },
         {
+          "stockCode": "1560",
+          "stockName": "中砂",
+          "sharesPrev": 1100000.0,
+          "sharesNew": 1100000.0,
+          "change": 0.0,
+          "weight": 0.6,
+          "status": "unchanged"
+        },
+        {
           "stockCode": "2882",
           "stockName": "國泰金",
           "sharesPrev": 6800000.0,
           "sharesNew": 6800000.0,
           "change": 0.0,
-          "weight": 0.59,
+          "weight": 0.57,
           "status": "unchanged"
         },
         {
@@ -714,16 +813,7 @@
           "sharesPrev": 410000.0,
           "sharesNew": 410000.0,
           "change": 0.0,
-          "weight": 0.5,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "2449",
-          "stockName": "京元電子",
-          "sharesPrev": 3450000.0,
-          "sharesNew": 3450000.0,
-          "change": 0.0,
-          "weight": 0.5,
+          "weight": 0.49,
           "status": "unchanged"
         },
         {
@@ -736,48 +826,21 @@
           "status": "unchanged"
         },
         {
-          "stockCode": "2368",
-          "stockName": "金像電",
-          "sharesPrev": 700000.0,
-          "sharesNew": 700000.0,
-          "change": 0.0,
-          "weight": 0.42,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "2360",
-          "stockName": "致茂",
-          "sharesPrev": 300000.0,
-          "sharesNew": 300000.0,
-          "change": 0.0,
-          "weight": 0.27,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3044",
-          "stockName": "健鼎",
-          "sharesPrev": 450000.0,
-          "sharesNew": 450000.0,
-          "change": 0.0,
-          "weight": 0.2,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3036",
-          "stockName": "文曄",
-          "sharesPrev": 1100000.0,
-          "sharesNew": 1100000.0,
-          "change": 0.0,
-          "weight": 0.17,
-          "status": "unchanged"
-        },
-        {
           "stockCode": "2891",
           "stockName": "中信金",
           "sharesPrev": 3000000.0,
           "sharesNew": 3000000.0,
           "change": 0.0,
-          "weight": 0.16,
+          "weight": 0.15,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "2379",
+          "stockName": "瑞昱",
+          "sharesPrev": 170000.0,
+          "sharesNew": 170000.0,
+          "change": 0.0,
+          "weight": 0.11,
           "status": "unchanged"
         },
         {
@@ -787,15 +850,6 @@
           "sharesNew": 410000.0,
           "change": 0.0,
           "weight": 0.11,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "2379",
-          "stockName": "瑞昱",
-          "sharesPrev": 170000.0,
-          "sharesNew": 170000.0,
-          "change": 0.0,
-          "weight": 0.1,
           "status": "unchanged"
         },
         {
@@ -813,7 +867,7 @@
           "sharesPrev": 350000.0,
           "sharesNew": 350000.0,
           "change": 0.0,
-          "weight": 0.07,
+          "weight": 0.08,
           "status": "unchanged"
         },
         {
@@ -853,15 +907,6 @@
           "status": "unchanged"
         },
         {
-          "stockCode": "6187",
-          "stockName": "萬潤",
-          "sharesPrev": 50000.0,
-          "sharesNew": 50000.0,
-          "change": 0.0,
-          "weight": 0.03,
-          "status": "unchanged"
-        },
-        {
           "stockCode": "6271",
           "stockName": "同欣電",
           "sharesPrev": 100000.0,
@@ -871,21 +916,12 @@
           "status": "unchanged"
         },
         {
-          "stockCode": "3264",
-          "stockName": "欣銓",
-          "sharesPrev": 1000.0,
-          "sharesNew": 1000.0,
+          "stockCode": "3533",
+          "stockName": "嘉澤",
+          "sharesPrev": 5000.0,
+          "sharesNew": 5000.0,
           "change": 0.0,
-          "weight": 0.0,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3665",
-          "stockName": "貿聯-KY",
-          "sharesPrev": 1000.0,
-          "sharesNew": 1000.0,
-          "change": 0.0,
-          "weight": 0.0,
+          "weight": 0.01,
           "status": "unchanged"
         },
         {
@@ -938,48 +974,39 @@
     {
       "code": "00991A",
       "name": "主動復華未來50",
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "stale": false,
       "holdings": [
         {
-          "stockCode": "2313",
-          "stockName": "華通電腦",
-          "sharesPrev": 700000.0,
-          "sharesNew": 1900000.0,
-          "change": 1200000.0,
-          "weight": 0.646,
+          "stockCode": "2345",
+          "stockName": "智邦科技",
+          "sharesPrev": 1300000.0,
+          "sharesNew": 1400000.0,
+          "change": 100000.0,
+          "weight": 4.65,
           "status": "increase"
         },
         {
-          "stockCode": "4958",
-          "stockName": "臻鼎-KY",
-          "sharesPrev": 450000.0,
-          "sharesNew": 0,
-          "change": -450000.0,
-          "weight": 0,
-          "status": "removed"
+          "stockCode": "6223",
+          "stockName": "旺矽科技",
+          "sharesPrev": 460000.0,
+          "sharesNew": 500000.0,
+          "change": 40000.0,
+          "weight": 3.722,
+          "status": "increase"
         },
         {
-          "stockCode": "2368",
-          "stockName": "金像電子",
-          "sharesPrev": 220000.0,
-          "sharesNew": 0,
-          "change": -220000.0,
-          "weight": 0,
-          "status": "removed"
+          "stockCode": "3653",
+          "stockName": "健策精密",
+          "sharesPrev": 470000.0,
+          "sharesNew": 480000.0,
+          "change": 10000.0,
+          "weight": 4.694,
+          "status": "increase"
         },
         {
-          "stockCode": "3665",
-          "stockName": "貿聯-KY",
-          "sharesPrev": 100000.0,
-          "sharesNew": 0,
-          "change": -100000.0,
-          "weight": 0,
-          "status": "removed"
-        },
-        {
-          "stockCode": "6505",
-          "stockName": "台塑石化",
+          "stockCode": "2883",
+          "stockName": "凱基金融",
           "sharesPrev": 8000.0,
           "sharesNew": 0,
           "change": -8000.0,
@@ -987,8 +1014,17 @@
           "status": "removed"
         },
         {
-          "stockCode": "2912",
-          "stockName": "統一超商",
+          "stockCode": "5274",
+          "stockName": "信驊科技",
+          "sharesPrev": 170500.0,
+          "sharesNew": 175500.0,
+          "change": 5000.0,
+          "weight": 3.998,
+          "status": "increase"
+        },
+        {
+          "stockCode": "2474",
+          "stockName": "可成科技",
           "sharesPrev": 0,
           "sharesNew": 1000.0,
           "change": 1000.0,
@@ -996,8 +1032,8 @@
           "status": "new"
         },
         {
-          "stockCode": "2615",
-          "stockName": "萬海航運",
+          "stockCode": "2542",
+          "stockName": "興富發建",
           "sharesPrev": 0,
           "sharesNew": 1000.0,
           "change": 1000.0,
@@ -1005,22 +1041,13 @@
           "status": "new"
         },
         {
-          "stockCode": "2609",
-          "stockName": "陽明海運",
-          "sharesPrev": 0,
-          "sharesNew": 1000.0,
-          "change": 1000.0,
-          "weight": 0.0,
-          "status": "new"
-        },
-        {
-          "stockCode": "2610",
-          "stockName": "中華航空",
-          "sharesPrev": 0,
-          "sharesNew": 1000.0,
-          "change": 1000.0,
-          "weight": 0.0,
-          "status": "new"
+          "stockCode": "8299",
+          "stockName": "群聯電子",
+          "sharesPrev": 1000.0,
+          "sharesNew": 0,
+          "change": -1000.0,
+          "weight": 0,
+          "status": "removed"
         },
         {
           "stockCode": "2330",
@@ -1028,7 +1055,7 @@
           "sharesPrev": 4000000.0,
           "sharesNew": 4000000.0,
           "change": 0.0,
-          "weight": 16.282,
+          "weight": 15.787,
           "status": "unchanged"
         },
         {
@@ -1037,7 +1064,7 @@
           "sharesPrev": 1450000.0,
           "sharesNew": 1450000.0,
           "change": 0.0,
-          "weight": 10.477,
+          "weight": 10.695,
           "status": "unchanged"
         },
         {
@@ -1046,7 +1073,7 @@
           "sharesPrev": 1250000.0,
           "sharesNew": 1250000.0,
           "change": 0.0,
-          "weight": 8.535,
+          "weight": 8.573,
           "status": "unchanged"
         },
         {
@@ -1055,7 +1082,7 @@
           "sharesPrev": 1800000.0,
           "sharesNew": 1800000.0,
           "change": 0.0,
-          "weight": 8.078,
+          "weight": 8.3,
           "status": "unchanged"
         },
         {
@@ -1064,7 +1091,7 @@
           "sharesPrev": 5800000.0,
           "sharesNew": 5800000.0,
           "change": 0.0,
-          "weight": 6.658,
+          "weight": 6.766,
           "status": "unchanged"
         },
         {
@@ -1073,7 +1100,7 @@
           "sharesPrev": 550000.0,
           "sharesNew": 550000.0,
           "change": 0.0,
-          "weight": 6.202,
+          "weight": 6.072,
           "status": "unchanged"
         },
         {
@@ -1082,7 +1109,7 @@
           "sharesPrev": 15000000.0,
           "sharesNew": 15000000.0,
           "change": 0.0,
-          "weight": 5.694,
+          "weight": 5.744,
           "status": "unchanged"
         },
         {
@@ -1091,25 +1118,7 @@
           "sharesPrev": 4800000.0,
           "sharesNew": 4800000.0,
           "change": 0.0,
-          "weight": 4.714,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3653",
-          "stockName": "健策精密",
-          "sharesPrev": 470000.0,
-          "sharesNew": 470000.0,
-          "change": 0.0,
-          "weight": 4.592,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "2345",
-          "stockName": "智邦科技",
-          "sharesPrev": 1300000.0,
-          "sharesNew": 1300000.0,
-          "change": 0.0,
-          "weight": 4.194,
+          "weight": 4.614,
           "status": "unchanged"
         },
         {
@@ -1118,16 +1127,7 @@
           "sharesPrev": 5000000.0,
           "sharesNew": 5000000.0,
           "change": 0.0,
-          "weight": 3.959,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "5274",
-          "stockName": "信驊科技",
-          "sharesPrev": 170500.0,
-          "sharesNew": 170500.0,
-          "change": 0.0,
-          "weight": 3.678,
+          "weight": 3.966,
           "status": "unchanged"
         },
         {
@@ -1136,16 +1136,7 @@
           "sharesPrev": 3600000.0,
           "sharesNew": 3600000.0,
           "change": 0.0,
-          "weight": 3.543,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "6223",
-          "stockName": "旺矽科技",
-          "sharesPrev": 460000.0,
-          "sharesNew": 460000.0,
-          "change": 0.0,
-          "weight": 3.464,
+          "weight": 3.538,
           "status": "unchanged"
         },
         {
@@ -1154,7 +1145,7 @@
           "sharesPrev": 300000.0,
           "sharesNew": 300000.0,
           "change": 0.0,
-          "weight": 1.963,
+          "weight": 2.063,
           "status": "unchanged"
         },
         {
@@ -1163,7 +1154,16 @@
           "sharesPrev": 500000.0,
           "sharesNew": 500000.0,
           "change": 0.0,
-          "weight": 0.672,
+          "weight": 0.671,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "2313",
+          "stockName": "華通電腦",
+          "sharesPrev": 1900000.0,
+          "sharesNew": 1900000.0,
+          "change": 0.0,
+          "weight": 0.646,
           "status": "unchanged"
         },
         {
@@ -1172,25 +1172,7 @@
           "sharesPrev": 190000.0,
           "sharesNew": 190000.0,
           "change": 0.0,
-          "weight": 0.305,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "2603",
-          "stockName": "長榮海運",
-          "sharesPrev": 600000.0,
-          "sharesNew": 600000.0,
-          "change": 0.0,
-          "weight": 0.302,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "2308",
-          "stockName": "台達電子",
-          "sharesPrev": 150000.0,
-          "sharesNew": 150000.0,
-          "change": 0.0,
-          "weight": 0.281,
+          "weight": 0.296,
           "status": "unchanged"
         },
         {
@@ -1199,7 +1181,25 @@
           "sharesPrev": 100000.0,
           "sharesNew": 100000.0,
           "change": 0.0,
-          "weight": 0.279,
+          "weight": 0.294,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "2603",
+          "stockName": "長榮海運",
+          "sharesPrev": 600000.0,
+          "sharesNew": 600000.0,
+          "change": 0.0,
+          "weight": 0.285,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "2308",
+          "stockName": "台達電子",
+          "sharesPrev": 150000.0,
+          "sharesNew": 150000.0,
+          "change": 0.0,
+          "weight": 0.285,
           "status": "unchanged"
         },
         {
@@ -1208,7 +1208,7 @@
           "sharesPrev": 3000000.0,
           "sharesNew": 3000000.0,
           "change": 0.0,
-          "weight": 0.265,
+          "weight": 0.26,
           "status": "unchanged"
         },
         {
@@ -1217,7 +1217,7 @@
           "sharesPrev": 150000.0,
           "sharesNew": 150000.0,
           "change": 0.0,
-          "weight": 0.259,
+          "weight": 0.253,
           "status": "unchanged"
         },
         {
@@ -1226,7 +1226,7 @@
           "sharesPrev": 400000.0,
           "sharesNew": 400000.0,
           "change": 0.0,
-          "weight": 0.217,
+          "weight": 0.216,
           "status": "unchanged"
         },
         {
@@ -1235,16 +1235,7 @@
           "sharesPrev": 270000.0,
           "sharesNew": 270000.0,
           "change": 0.0,
-          "weight": 0.207,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "8299",
-          "stockName": "群聯電子",
-          "sharesPrev": 1000.0,
-          "sharesNew": 1000.0,
-          "change": 0.0,
-          "weight": 0.003,
+          "weight": 0.204,
           "status": "unchanged"
         },
         {
@@ -1252,15 +1243,6 @@
           "stockName": "藥華醫藥",
           "sharesPrev": 1000.0,
           "sharesNew": 1000.0,
-          "change": 0.0,
-          "weight": 0.002,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "2382",
-          "stockName": "廣達電腦",
-          "sharesPrev": 4000.0,
-          "sharesNew": 4000.0,
           "change": 0.0,
           "weight": 0.002,
           "status": "unchanged"
@@ -1279,6 +1261,15 @@
           "stockName": "鴻海精密",
           "sharesPrev": 5000.0,
           "sharesNew": 5000.0,
+          "change": 0.0,
+          "weight": 0.002,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "2382",
+          "stockName": "廣達電腦",
+          "sharesPrev": 4000.0,
+          "sharesNew": 4000.0,
           "change": 0.0,
           "weight": 0.002,
           "status": "unchanged"
@@ -1365,8 +1356,8 @@
           "status": "unchanged"
         },
         {
-          "stockCode": "2883",
-          "stockName": "凱基金融",
+          "stockCode": "2887",
+          "stockName": "台新新光",
           "sharesPrev": 8000.0,
           "sharesNew": 8000.0,
           "change": 0.0,
@@ -1374,10 +1365,10 @@
           "status": "unchanged"
         },
         {
-          "stockCode": "2887",
-          "stockName": "台新新光",
-          "sharesPrev": 8000.0,
-          "sharesNew": 8000.0,
+          "stockCode": "2912",
+          "stockName": "統一超商",
+          "sharesPrev": 1000.0,
+          "sharesNew": 1000.0,
           "change": 0.0,
           "weight": 0.0,
           "status": "unchanged"
@@ -1410,8 +1401,35 @@
           "status": "unchanged"
         },
         {
+          "stockCode": "2615",
+          "stockName": "萬海航運",
+          "sharesPrev": 1000.0,
+          "sharesNew": 1000.0,
+          "change": 0.0,
+          "weight": 0.0,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "2609",
+          "stockName": "陽明海運",
+          "sharesPrev": 1000.0,
+          "sharesNew": 1000.0,
+          "change": 0.0,
+          "weight": 0.0,
+          "status": "unchanged"
+        },
+        {
           "stockCode": "1216",
           "stockName": "統一企業",
+          "sharesPrev": 1000.0,
+          "sharesNew": 1000.0,
+          "change": 0.0,
+          "weight": 0.0,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "2610",
+          "stockName": "中華航空",
           "sharesPrev": 1000.0,
           "sharesNew": 1000.0,
           "change": 0.0,
@@ -1433,7 +1451,7 @@
       "code": "00982A",
       "name": "主動群益台灣強棒",
       "asOfDate": "2026-12-15",
-      "stale": false,
+      "stale": true,
       "holdings": [
         {
           "stockCode": "6531",
@@ -1944,44 +1962,35 @@
     {
       "code": "00992A",
       "name": "主動群益科技創新",
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "stale": false,
       "holdings": [
         {
-          "stockCode": "2368",
-          "stockName": "金像電",
-          "sharesPrev": 785000.0,
-          "sharesNew": 392000.0,
-          "change": -393000.0,
-          "weight": 0.692,
+          "stockCode": "3665",
+          "stockName": "貿聯-KY",
+          "sharesPrev": 1731000.0,
+          "sharesNew": 1154000.0,
+          "change": -577000.0,
+          "weight": 3.9272,
           "status": "decrease"
         },
         {
-          "stockCode": "3491",
-          "stockName": "昇達科",
-          "sharesPrev": 360000.0,
-          "sharesNew": 598000.0,
-          "change": 238000.0,
-          "weight": 2.4231,
-          "status": "increase"
+          "stockCode": "2368",
+          "stockName": "金像電",
+          "sharesPrev": 392000.0,
+          "sharesNew": 0,
+          "change": -392000.0,
+          "weight": 0,
+          "status": "removed"
         },
         {
           "stockCode": "2308",
           "stockName": "台達電",
-          "sharesPrev": 233000.0,
-          "sharesNew": 116000.0,
-          "change": -117000.0,
-          "weight": 0.302,
-          "status": "decrease"
-        },
-        {
-          "stockCode": "2454",
-          "stockName": "聯發科",
-          "sharesPrev": 371000.0,
-          "sharesNew": 471000.0,
-          "change": 100000.0,
-          "weight": 4.4776,
-          "status": "increase"
+          "sharesPrev": 116000.0,
+          "sharesNew": 0,
+          "change": -116000.0,
+          "weight": 0,
+          "status": "removed"
         },
         {
           "stockCode": "2330",
@@ -1989,7 +1998,7 @@
           "sharesPrev": 1246000.0,
           "sharesNew": 1246000.0,
           "change": 0.0,
-          "weight": 7.0613,
+          "weight": 6.7979,
           "status": "unchanged"
         },
         {
@@ -1998,7 +2007,7 @@
           "sharesPrev": 617000.0,
           "sharesNew": 617000.0,
           "change": 0.0,
-          "weight": 6.2065,
+          "weight": 6.2909,
           "status": "unchanged"
         },
         {
@@ -2007,16 +2016,7 @@
           "sharesPrev": 1355000.0,
           "sharesNew": 1355000.0,
           "change": 0.0,
-          "weight": 6.0856,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3665",
-          "stockName": "貿聯-KY",
-          "sharesPrev": 1731000.0,
-          "sharesNew": 1731000.0,
-          "change": 0.0,
-          "weight": 6.0331,
+          "weight": 6.2215,
           "status": "unchanged"
         },
         {
@@ -2025,7 +2025,7 @@
           "sharesPrev": 921000.0,
           "sharesNew": 921000.0,
           "change": 0.0,
-          "weight": 5.7545,
+          "weight": 5.8706,
           "status": "unchanged"
         },
         {
@@ -2034,7 +2034,7 @@
           "sharesPrev": 1743000.0,
           "sharesNew": 1743000.0,
           "change": 0.0,
-          "weight": 5.4328,
+          "weight": 5.3432,
           "status": "unchanged"
         },
         {
@@ -2043,7 +2043,7 @@
           "sharesPrev": 3032000.0,
           "sharesNew": 3032000.0,
           "change": 0.0,
-          "weight": 4.8456,
+          "weight": 4.8889,
           "status": "unchanged"
         },
         {
@@ -2052,7 +2052,7 @@
           "sharesPrev": 414000.0,
           "sharesNew": 414000.0,
           "change": 0.0,
-          "weight": 4.5458,
+          "weight": 4.5286,
           "status": "unchanged"
         },
         {
@@ -2061,7 +2061,16 @@
           "sharesPrev": 252000.0,
           "sharesNew": 252000.0,
           "change": 0.0,
-          "weight": 4.2879,
+          "weight": 4.4955,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "2454",
+          "stockName": "聯發科",
+          "sharesPrev": 471000.0,
+          "sharesNew": 471000.0,
+          "change": 0.0,
+          "weight": 4.4651,
           "status": "unchanged"
         },
         {
@@ -2070,7 +2079,7 @@
           "sharesPrev": 366000.0,
           "sharesNew": 366000.0,
           "change": 0.0,
-          "weight": 4.2417,
+          "weight": 4.4434,
           "status": "unchanged"
         },
         {
@@ -2079,7 +2088,7 @@
           "sharesPrev": 364000.0,
           "sharesNew": 364000.0,
           "change": 0.0,
-          "weight": 3.8163,
+          "weight": 3.7457,
           "status": "unchanged"
         },
         {
@@ -2088,7 +2097,7 @@
           "sharesPrev": 242000.0,
           "sharesNew": 242000.0,
           "change": 0.0,
-          "weight": 3.7989,
+          "weight": 3.6929,
           "status": "unchanged"
         },
         {
@@ -2097,7 +2106,7 @@
           "sharesPrev": 12620868.0,
           "sharesNew": 12620868.0,
           "change": 0.0,
-          "weight": 3.5226,
+          "weight": 3.3065,
           "status": "unchanged"
         },
         {
@@ -2106,7 +2115,16 @@
           "sharesPrev": 5245000.0,
           "sharesNew": 5245000.0,
           "change": 0.0,
-          "weight": 2.7718,
+          "weight": 2.7765,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "3491",
+          "stockName": "昇達科",
+          "sharesPrev": 598000.0,
+          "sharesNew": 598000.0,
+          "change": 0.0,
+          "weight": 2.3742,
           "status": "unchanged"
         },
         {
@@ -2115,7 +2133,7 @@
           "sharesPrev": 68000.0,
           "sharesNew": 68000.0,
           "change": 0.0,
-          "weight": 2.0424,
+          "weight": 2.1415,
           "status": "unchanged"
         },
         {
@@ -2124,7 +2142,7 @@
           "sharesPrev": 141000.0,
           "sharesNew": 141000.0,
           "change": 0.0,
-          "weight": 1.9177,
+          "weight": 1.906,
           "status": "unchanged"
         },
         {
@@ -2133,7 +2151,7 @@
           "sharesPrev": 1098000.0,
           "sharesNew": 1098000.0,
           "change": 0.0,
-          "weight": 1.8636,
+          "weight": 1.7615,
           "status": "unchanged"
         },
         {
@@ -2142,7 +2160,7 @@
           "sharesPrev": 1157000.0,
           "sharesNew": 1157000.0,
           "change": 0.0,
-          "weight": 1.5851,
+          "weight": 1.5718,
           "status": "unchanged"
         },
         {
@@ -2151,7 +2169,7 @@
           "sharesPrev": 1334013.0,
           "sharesNew": 1334013.0,
           "change": 0.0,
-          "weight": 1.4704,
+          "weight": 1.4628,
           "status": "unchanged"
         },
         {
@@ -2160,7 +2178,7 @@
           "sharesPrev": 163000.0,
           "sharesNew": 163000.0,
           "change": 0.0,
-          "weight": 1.1939,
+          "weight": 1.2503,
           "status": "unchanged"
         },
         {
@@ -2169,7 +2187,7 @@
           "sharesPrev": 298000.0,
           "sharesNew": 298000.0,
           "change": 0.0,
-          "weight": 1.1526,
+          "weight": 1.1429,
           "status": "unchanged"
         },
         {
@@ -2178,7 +2196,7 @@
           "sharesPrev": 1156000.0,
           "sharesNew": 1156000.0,
           "change": 0.0,
-          "weight": 1.0744,
+          "weight": 1.0459,
           "status": "unchanged"
         },
         {
@@ -2187,16 +2205,7 @@
           "sharesPrev": 755000.0,
           "sharesNew": 755000.0,
           "change": 0.0,
-          "weight": 1.0322,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "6274",
-          "stockName": "台燿",
-          "sharesPrev": 533000.0,
-          "sharesNew": 533000.0,
-          "change": 0.0,
-          "weight": 0.8352,
+          "weight": 1.0032,
           "status": "unchanged"
         },
         {
@@ -2205,7 +2214,16 @@
           "sharesPrev": 2057000.0,
           "sharesNew": 2057000.0,
           "change": 0.0,
-          "weight": 0.8101,
+          "weight": 0.8472,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "6274",
+          "stockName": "台燿",
+          "sharesPrev": 533000.0,
+          "sharesNew": 533000.0,
+          "change": 0.0,
+          "weight": 0.8205,
           "status": "unchanged"
         },
         {
@@ -2214,7 +2232,7 @@
           "sharesPrev": 579000.0,
           "sharesNew": 579000.0,
           "change": 0.0,
-          "weight": 0.7022,
+          "weight": 0.7357,
           "status": "unchanged"
         },
         {
@@ -2223,16 +2241,7 @@
           "sharesPrev": 140675.0,
           "sharesNew": 140675.0,
           "change": 0.0,
-          "weight": 0.5461,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "8021",
-          "stockName": "尖點",
-          "sharesPrev": 870253.0,
-          "sharesNew": 870253.0,
-          "change": 0.0,
-          "weight": 0.5203,
+          "weight": 0.5718,
           "status": "unchanged"
         },
         {
@@ -2241,7 +2250,7 @@
           "sharesPrev": 351000.0,
           "sharesNew": 351000.0,
           "change": 0.0,
-          "weight": 0.5082,
+          "weight": 0.5138,
           "status": "unchanged"
         },
         {
@@ -2250,7 +2259,16 @@
           "sharesPrev": 450000.0,
           "sharesNew": 450000.0,
           "change": 0.0,
-          "weight": 0.5043,
+          "weight": 0.5019,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "8021",
+          "stockName": "尖點",
+          "sharesPrev": 870253.0,
+          "sharesNew": 870253.0,
+          "change": 0.0,
+          "weight": 0.4994,
           "status": "unchanged"
         },
         {
@@ -2259,7 +2277,7 @@
           "sharesPrev": 206000.0,
           "sharesNew": 206000.0,
           "change": 0.0,
-          "weight": 0.4161,
+          "weight": 0.41,
           "status": "unchanged"
         },
         {
@@ -2268,16 +2286,7 @@
           "sharesPrev": 214000.0,
           "sharesNew": 214000.0,
           "change": 0.0,
-          "weight": 0.4002,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "3231",
-          "stockName": "緯創",
-          "sharesPrev": 1000000.0,
-          "sharesNew": 1000000.0,
-          "change": 0.0,
-          "weight": 0.3995,
+          "weight": 0.397,
           "status": "unchanged"
         },
         {
@@ -2286,7 +2295,16 @@
           "sharesPrev": 166000.0,
           "sharesNew": 166000.0,
           "change": 0.0,
-          "weight": 0.3984,
+          "weight": 0.3864,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "3231",
+          "stockName": "緯創",
+          "sharesPrev": 1000000.0,
+          "sharesNew": 1000000.0,
+          "change": 0.0,
+          "weight": 0.3862,
           "status": "unchanged"
         },
         {
@@ -2295,7 +2313,7 @@
           "sharesPrev": 260000.0,
           "sharesNew": 260000.0,
           "change": 0.0,
-          "weight": 0.3495,
+          "weight": 0.3476,
           "status": "unchanged"
         },
         {
@@ -2304,16 +2322,7 @@
           "sharesPrev": 419000.0,
           "sharesNew": 419000.0,
           "change": 0.0,
-          "weight": 0.3377,
-          "status": "unchanged"
-        },
-        {
-          "stockCode": "2351",
-          "stockName": "順德",
-          "sharesPrev": 1075000.0,
-          "sharesNew": 1075000.0,
-          "change": 0.0,
-          "weight": 0.3152,
+          "weight": 0.3276,
           "status": "unchanged"
         },
         {
@@ -2322,7 +2331,7 @@
           "sharesPrev": 1160000.0,
           "sharesNew": 1160000.0,
           "change": 0.0,
-          "weight": 0.3073,
+          "weight": 0.3211,
           "status": "unchanged"
         },
         {
@@ -2331,31 +2340,123 @@
           "sharesPrev": 76000.0,
           "sharesNew": 76000.0,
           "change": 0.0,
-          "weight": 0.3058,
+          "weight": 0.3202,
+          "status": "unchanged"
+        },
+        {
+          "stockCode": "2351",
+          "stockName": "順德",
+          "sharesPrev": 1075000.0,
+          "sharesNew": 1075000.0,
+          "change": 0.0,
+          "weight": 0.315,
           "status": "unchanged"
         }
       ]
     }
   ],
   "crossFundSignals": {
-    "coBuy": [],
-    "coSell": [
+    "coBuy": [
       {
-        "stockCode": "2368",
-        "stockName": "金像電子",
+        "stockCode": "3653",
+        "stockName": "健策",
+        "count": 3,
+        "funds": [
+          {
+            "code": "00981A",
+            "status": "increase",
+            "change": 50000.0,
+            "weight": 5.58
+          },
+          {
+            "code": "00403A",
+            "status": "increase",
+            "change": 30000.0,
+            "weight": 5.69
+          },
+          {
+            "code": "00991A",
+            "status": "increase",
+            "change": 10000.0,
+            "weight": 4.694
+          }
+        ]
+      },
+      {
+        "stockCode": "2345",
+        "stockName": "智邦",
         "count": 2,
         "funds": [
           {
+            "code": "00981A",
+            "status": "increase",
+            "change": 80000.0,
+            "weight": 5.95
+          },
+          {
             "code": "00991A",
+            "status": "increase",
+            "change": 100000.0,
+            "weight": 4.65
+          }
+        ]
+      }
+    ],
+    "coSell": [
+      {
+        "stockCode": "3189",
+        "stockName": "景碩",
+        "count": 2,
+        "funds": [
+          {
+            "code": "00981A",
+            "status": "decrease",
+            "change": -2216000.0,
+            "weight": 0.66
+          },
+          {
+            "code": "00403A",
+            "status": "decrease",
+            "change": -2200000.0,
+            "weight": 0.75
+          }
+        ]
+      },
+      {
+        "stockCode": "2368",
+        "stockName": "金像電",
+        "count": 2,
+        "funds": [
+          {
+            "code": "00403A",
+            "status": "decrease",
+            "change": -550000.0,
+            "weight": 0.09
+          },
+          {
+            "code": "00992A",
             "status": "removed",
-            "change": -220000.0,
+            "change": -392000.0,
+            "weight": 0
+          }
+        ]
+      },
+      {
+        "stockCode": "3665",
+        "stockName": "貿聯-KY",
+        "count": 2,
+        "funds": [
+          {
+            "code": "00403A",
+            "status": "removed",
+            "change": -1000.0,
             "weight": 0
           },
           {
             "code": "00992A",
             "status": "decrease",
-            "change": -393000.0,
-            "weight": 0.692
+            "change": -577000.0,
+            "weight": 3.9272
           }
         ]
       }

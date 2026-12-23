@@ -1,125 +1,125 @@
 {
-  "asOfDate": "2026-12-22",
+  "asOfDate": "2026-12-23",
   "holdings": [
     {
       "stockCode": "2330",
       "stockName": "台積電",
       "shares": 9000000.0,
-      "weight": 17.69
+      "weight": 18.07
     },
     {
       "stockCode": "2454",
       "stockName": "聯發科",
       "shares": 2180000.0,
-      "weight": 7.45
+      "weight": 7.44
     },
     {
       "stockCode": "3017",
       "stockName": "奇鋐",
       "shares": 3000000.0,
-      "weight": 6.45
+      "weight": 6.17
     },
     {
       "stockCode": "3653",
       "stockName": "健策",
-      "shares": 1280000.0,
-      "weight": 5.8
+      "shares": 1200000.0,
+      "weight": 5.23
     },
     {
       "stockCode": "3443",
       "stockName": "創意",
       "shares": 845000.0,
-      "weight": 5.19
+      "weight": 4.95
     },
     {
       "stockCode": "2383",
       "stockName": "台光電",
       "shares": 1620000.0,
-      "weight": 5.03
+      "weight": 4.87
     },
     {
       "stockCode": "3037",
       "stockName": "欣興",
       "shares": 7620000.0,
-      "weight": 4.09
+      "weight": 3.94
     },
     {
       "stockCode": "6669",
       "stockName": "緯穎",
       "shares": 2450956.0,
-      "weight": 3.65
+      "weight": 3.68
     },
     {
       "stockCode": "3711",
       "stockName": "日月光投控",
       "shares": 6650000.0,
-      "weight": 3.23
+      "weight": 3.21
     },
     {
       "stockCode": "6223",
       "stockName": "旺矽",
       "shares": 1000000.0,
-      "weight": 3.02
+      "weight": 2.89
     },
     {
       "stockCode": "2345",
       "stockName": "智邦",
       "shares": 1620000.0,
-      "weight": 2.46
+      "weight": 2.35
     },
     {
       "stockCode": "1303",
       "stockName": "南亞",
       "shares": 13100000.0,
-      "weight": 2.29
+      "weight": 2.34
     },
     {
       "stockCode": "8996",
       "stockName": "高力",
       "shares": 1880000.0,
-      "weight": 2.17
+      "weight": 2.07
     },
     {
       "stockCode": "5274",
       "stockName": "信驊",
       "shares": 195500.0,
-      "weight": 2.11
+      "weight": 2.02
     },
     {
       "stockCode": "3008",
       "stockName": "大立光",
       "shares": 450000.0,
-      "weight": 1.71
-    },
-    {
-      "stockCode": "2327",
-      "stockName": "國巨*",
-      "shares": 5400000.0,
       "weight": 1.68
     },
     {
       "stockCode": "3661",
       "stockName": "世芯-KY",
       "shares": 360000.0,
-      "weight": 1.54
+      "weight": 1.47
+    },
+    {
+      "stockCode": "2327",
+      "stockName": "國巨*",
+      "shares": 4400000.0,
+      "weight": 1.36
     },
     {
       "stockCode": "2313",
       "stockName": "華通",
-      "shares": 4500000.0,
-      "weight": 0.75
+      "shares": 5000000.0,
+      "weight": 0.83
     },
     {
       "stockCode": "2317",
       "stockName": "鴻海",
       "shares": 3400000.0,
-      "weight": 0.7
+      "weight": 0.73
     },
     {
       "stockCode": "2882",
       "stockName": "國泰金",
       "shares": 7300000.0,
-      "weight": 0.64
+      "weight": 0.67
     },
     {
       "stockCode": "1560",
@@ -128,46 +128,52 @@
       "weight": 0.61
     },
     {
-      "stockCode": "2408",
-      "stockName": "南亞科",
-      "shares": 2250000.0,
-      "weight": 0.59
-    },
-    {
       "stockCode": "3036",
       "stockName": "文曄",
       "shares": 2700000.0,
-      "weight": 0.47
+      "weight": 0.52
+    },
+    {
+      "stockCode": "2891",
+      "stockName": "中信金",
+      "shares": 9000000.0,
+      "weight": 0.48
+    },
+    {
+      "stockCode": "2408",
+      "stockName": "南亞科",
+      "shares": 1700000.0,
+      "weight": 0.46
     },
     {
       "stockCode": "6805",
       "stockName": "富世達",
       "shares": 410000.0,
-      "weight": 0.46
+      "weight": 0.45
     },
     {
       "stockCode": "6515",
       "stockName": "穎崴",
       "shares": 170000.0,
-      "weight": 0.46
+      "weight": 0.44
+    },
+    {
+      "stockCode": "2379",
+      "stockName": "瑞昱",
+      "shares": 500000.0,
+      "weight": 0.42
     },
     {
       "stockCode": "2360",
       "stockName": "致茂",
       "shares": 500000.0,
-      "weight": 0.44
-    },
-    {
-      "stockCode": "2891",
-      "stockName": "中信金",
-      "shares": 7500000.0,
-      "weight": 0.38
+      "weight": 0.42
     },
     {
       "stockCode": "2049",
       "stockName": "上銀",
       "shares": 1000000.0,
-      "weight": 0.38
+      "weight": 0.37
     },
     {
       "stockCode": "3044",
@@ -176,22 +182,16 @@
       "weight": 0.32
     },
     {
-      "stockCode": "2379",
-      "stockName": "瑞昱",
-      "shares": 400000.0,
-      "weight": 0.31
-    },
-    {
-      "stockCode": "3189",
-      "stockName": "景碩",
-      "shares": 490000.0,
-      "weight": 0.18
-    },
-    {
       "stockCode": "2881",
       "stockName": "富邦金",
-      "shares": 1300000.0,
-      "weight": 0.15
+      "shares": 2000000.0,
+      "weight": 0.24
+    },
+    {
+      "stockCode": "2883",
+      "stockName": "凱基金",
+      "shares": 4000000.0,
+      "weight": 0.11
     },
     {
       "stockCode": "1519",
@@ -200,27 +200,21 @@
       "weight": 0.11
     },
     {
-      "stockCode": "2883",
-      "stockName": "凱基金",
-      "shares": 4000000.0,
-      "weight": 0.1
-    },
-    {
-      "stockCode": "2368",
-      "stockName": "金像電",
-      "shares": 150000.0,
-      "weight": 0.09
-    },
-    {
       "stockCode": "6285",
       "stockName": "啟碁",
       "shares": 350000.0,
-      "weight": 0.09
+      "weight": 0.1
     },
     {
       "stockCode": "8069",
       "stockName": "元太",
       "shares": 700000.0,
+      "weight": 0.1
+    },
+    {
+      "stockCode": "3533",
+      "stockName": "嘉澤",
+      "shares": 50000.0,
       "weight": 0.09
     },
     {
@@ -248,6 +242,12 @@
       "weight": 0.04
     },
     {
+      "stockCode": "5289",
+      "stockName": "宜鼎",
+      "shares": 50000.0,
+      "weight": 0.04
+    },
+    {
       "stockCode": "5347",
       "stockName": "世界",
       "shares": 300000.0,
@@ -260,9 +260,9 @@
       "weight": 0.02
     },
     {
-      "stockCode": "3533",
-      "stockName": "嘉澤",
-      "shares": 5000.0,
+      "stockCode": "6505",
+      "stockName": "台塑化",
+      "shares": 150000.0,
       "weight": 0.01
     },
     {

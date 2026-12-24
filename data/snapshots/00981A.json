@@ -1,167 +1,167 @@
 {
-  "asOfDate": "2026-12-23",
+  "asOfDate": "2026-12-24",
   "holdings": [
     {
       "stockCode": "2330",
       "stockName": "台積電",
       "shares": 20216000.0,
-      "weight": 18.39
-    },
-    {
-      "stockCode": "2454",
-      "stockName": "聯發科",
-      "shares": 4793000.0,
-      "weight": 7.41
+      "weight": 18.2
     },
     {
       "stockCode": "3017",
       "stockName": "奇鋐",
       "shares": 7732000.0,
-      "weight": 7.2
+      "weight": 7.63
+    },
+    {
+      "stockCode": "2454",
+      "stockName": "聯發科",
+      "shares": 4793000.0,
+      "weight": 7.15
     },
     {
       "stockCode": "2383",
       "stockName": "台光電",
       "shares": 4959000.0,
-      "weight": 6.75
+      "weight": 6.84
     },
     {
       "stockCode": "3711",
       "stockName": "日月光投控",
       "shares": 27417000.0,
-      "weight": 6.0
-    },
-    {
-      "stockCode": "2345",
-      "stockName": "智邦",
-      "shares": 8132000.0,
-      "weight": 5.35
+      "weight": 5.91
     },
     {
       "stockCode": "3653",
       "stockName": "健策",
       "shares": 2689000.0,
-      "weight": 5.31
+      "weight": 5.62
+    },
+    {
+      "stockCode": "2345",
+      "stockName": "智邦",
+      "shares": 8132000.0,
+      "weight": 5.49
     },
     {
       "stockCode": "3037",
       "stockName": "欣興",
       "shares": 20843000.0,
-      "weight": 4.88
-    },
-    {
-      "stockCode": "6223",
-      "stockName": "旺矽",
-      "shares": 2813000.0,
-      "weight": 3.68
+      "weight": 4.96
     },
     {
       "stockCode": "2308",
       "stockName": "台達電",
       "shares": 8106000.0,
+      "weight": 3.56
+    },
+    {
+      "stockCode": "6223",
+      "stockName": "旺矽",
+      "shares": 2813000.0,
       "weight": 3.53
     },
     {
       "stockCode": "3443",
       "stockName": "創意",
       "shares": 1288000.0,
-      "weight": 3.42
+      "weight": 3.52
     },
     {
       "stockCode": "2327",
       "stockName": "國巨*",
       "shares": 23519000.0,
-      "weight": 3.3
+      "weight": 3.23
     },
     {
       "stockCode": "6669",
       "stockName": "緯穎",
-      "shares": 3897561.0,
-      "weight": 2.65
+      "shares": 4027561.0,
+      "weight": 2.86
     },
     {
       "stockCode": "2368",
       "stockName": "金像電",
       "shares": 9220000.0,
-      "weight": 2.38
+      "weight": 2.4
     },
     {
       "stockCode": "3665",
       "stockName": "貿聯-KY",
       "shares": 4539848.0,
-      "weight": 2.29
+      "weight": 2.22
     },
     {
       "stockCode": "6274",
       "stockName": "台燿",
       "shares": 7342000.0,
-      "weight": 1.65
+      "weight": 1.62
     },
     {
       "stockCode": "2303",
       "stockName": "聯電",
-      "shares": 44024000.0,
-      "weight": 1.59
-    },
-    {
-      "stockCode": "5274",
-      "stockName": "信驊",
-      "shares": 206900.0,
-      "weight": 0.97
+      "shares": 39621000.0,
+      "weight": 1.38
     },
     {
       "stockCode": "6805",
       "stockName": "富世達",
       "shares": 1877000.0,
-      "weight": 0.93
+      "weight": 0.96
+    },
+    {
+      "stockCode": "5274",
+      "stockName": "信驊",
+      "shares": 206900.0,
+      "weight": 0.85
     },
     {
       "stockCode": "2449",
       "stockName": "京元電子",
       "shares": 7956450.0,
-      "weight": 0.57
-    },
-    {
-      "stockCode": "3533",
-      "stockName": "嘉澤",
-      "shares": 667000.0,
-      "weight": 0.52
+      "weight": 0.55
     },
     {
       "stockCode": "8996",
       "stockName": "高力",
       "shares": 981000.0,
-      "weight": 0.49
+      "weight": 0.51
+    },
+    {
+      "stockCode": "3533",
+      "stockName": "嘉澤",
+      "shares": 667000.0,
+      "weight": 0.5
     },
     {
       "stockCode": "2317",
       "stockName": "鴻海",
       "shares": 4637000.0,
-      "weight": 0.45
+      "weight": 0.44
     },
     {
       "stockCode": "6271",
       "stockName": "同欣電",
       "shares": 4010000.0,
-      "weight": 0.36
+      "weight": 0.34
     },
     {
       "stockCode": "6510",
       "stockName": "精測",
       "shares": 482000.0,
-      "weight": 0.36
+      "weight": 0.34
     },
     {
       "stockCode": "2618",
       "stockName": "長榮航",
       "shares": 16951000.0,
-      "weight": 0.34
+      "weight": 0.33
     },
     {
       "stockCode": "2891",
       "stockName": "中信金",
       "shares": 9355000.0,
-      "weight": 0.23
+      "weight": 0.22
     },
     {
       "stockCode": "3264",
@@ -173,13 +173,19 @@
       "stockCode": "6278",
       "stockName": "台表科",
       "shares": 2332000.0,
-      "weight": 0.17
+      "weight": 0.16
+    },
+    {
+      "stockCode": "2301",
+      "stockName": "光寶科",
+      "shares": 1692000.0,
+      "weight": 0.15
     },
     {
       "stockCode": "6191",
       "stockName": "精成科",
       "shares": 3921000.0,
-      "weight": 0.13
+      "weight": 0.12
     },
     {
       "stockCode": "1590",
@@ -203,12 +209,6 @@
       "stockCode": "4979",
       "stockName": "華星光",
       "shares": 444000.0,
-      "weight": 0.05
-    },
-    {
-      "stockCode": "2301",
-      "stockName": "光寶科",
-      "shares": 592000.0,
       "weight": 0.05
     },
     {
@@ -260,20 +260,8 @@
       "weight": 0.0
     },
     {
-      "stockCode": "4958",
-      "stockName": "臻鼎-KY",
-      "shares": 1000.0,
-      "weight": 0.0
-    },
-    {
       "stockCode": "2382",
       "stockName": "廣達",
-      "shares": 1000.0,
-      "weight": 0.0
-    },
-    {
-      "stockCode": "2408",
-      "stockName": "南亞科",
       "shares": 1000.0,
       "weight": 0.0
     },
